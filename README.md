@@ -135,7 +135,7 @@ To deploy updates:
 npm run deploy
 ```
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Build a modern React-based e-commerce interface.
 - Improve frontend development and component architecture skills.
@@ -170,9 +170,9 @@ Electronics & Telecommunication Engineering Student | Frontend Developer | React
 ---
 
 <p align="center">
-  Made with ❤️, creativity and React.
+  Made with , creativity and React.
 </p>
 
 <p align="center">
-  <strong>BLUSHIFY — Your Beauty, Your Glow. ✨</strong>
+  <strong>BLUSHIFY — Your Beauty, Your Glow. </strong>
 </p>
