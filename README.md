@@ -156,19 +156,10 @@ npm run deploy
 - ⭐ Customer reviews and ratings.
 - 🎁 Personalized beauty recommendations.
 
-## 📸 Screenshots
 
-Add your actual project screenshots here.
 
-```markdown
-![Blushify Homepage](./screenshots/homepage.png)
-![Product Collection](./screenshots/products.png)
-![Product Details](./screenshots/product-details.png)
-```
 
-## 👩‍💻 Developer
-
-**Tejashri Patil**
+ Developer : **Tejashri Patil**
 
 Electronics & Telecommunication Engineering Student | Frontend Developer | React Developer
 
